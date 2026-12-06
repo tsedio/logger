@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    # Only propose versions released 14 days ago, so the auto-merge never merges a fresh (possibly compromised) release
+    cooldown:
+      default-days: 14
     assignees:
       - "Romakita"
     reviewers:
