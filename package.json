@@ -72,7 +72,7 @@
     "@commitlint/cli": "19.8.1",
     "@commitlint/config-conventional": "19.8.1",
     "@swc/core": "1.13.3",
-    "@swc/helpers": "0.5.17",
+    "@swc/helpers": "0.5.24",
     "@tsed/markdown-it-symbols": "3.20.9",
     "@tsed/monorepo-utils": "3.3.3",
     "@tsed/ts-doc": "5.0.0",
