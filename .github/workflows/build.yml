@@ -98,6 +98,10 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        # The release commit is pushed with these credentials: an admin token bypasses the merge queue
+        # ruleset, while the default GITHUB_TOKEN (github-actions) is rejected with GH013.
+        with:
+          token: ${{ secrets.GH_TOKEN }}
       - name: Use Node.js
         uses: actions/setup-node@v4
         with:
