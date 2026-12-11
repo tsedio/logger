@@ -3082,7 +3082,7 @@ __metadata:
     is-ci: "npm:^4.1.0"
     lerna: "npm:8.2.3"
     lint-staged: "npm:^16.1.4"
-    nodemailer: "npm:^9.1.1"
+    nodemailer: "npm:^10.1.4"
     oxfmt: "npm:0.59.0"
     oxlint: "npm:1.74.0"
     semantic-release: "npm:^24.2.7"
@@ -3134,7 +3134,7 @@ __metadata:
     "@tsed/logger": "workspace:*"
     "@tsed/typescript": "workspace:*"
     "@types/nodemailer": "npm:^8.0.1"
-    nodemailer: "npm:^9.1.1"
+    nodemailer: "npm:^10.1.4"
     tslib: "npm:2.8.1"
     typescript: "npm:7.0.2"
   peerDependencies:
@@ -11511,10 +11511,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:^9.1.1":
-  version: 9.1.1
-  resolution: "nodemailer@npm:9.1.1"
-  checksum: 10/d84fd16456a8b1e1f979e65f78f3963819ed0500aaf51544d5da04634ceb0364e5ad7c784793bf7dd7b0028d4bee1d48e5b316394c5c538dbda99f4fc5aa7502
+"nodemailer@npm:^10.1.4":
+  version: 10.1.4
+  resolution: "nodemailer@npm:10.1.4"
+  checksum: 10/512356b0eae46b08a146c4f3f54d4f863928a9403e95d0c32aff4cb3948e24aab0fbf2819cd3c3404ccb817e2e3d8ff4c16e36d8212bc33c0ea86bf55fee97d3
   languageName: node
   linkType: hard
 
