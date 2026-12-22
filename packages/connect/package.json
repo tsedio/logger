@@ -48,7 +48,7 @@
     "@tsed/logger": "workspace:*",
     "@tsed/typescript": "workspace:*",
     "typescript": "7.0.2",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.11"
   },
   "peerDependencies": {
     "@tsed/logger": ">=8.0.0"
